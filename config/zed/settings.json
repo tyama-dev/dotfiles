@@ -42,26 +42,26 @@
   "auto_update": true,
   "languages": {
     "JavaScript": {
-      "formatter": {
-        "external": {
-          "command": "node_modules/.bin/prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"],
-        },
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
       },
     },
     "TypeScript": {
-      "formatter": {
-        "external": {
-          "command": "node_modules/.bin/prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"],
-        },
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
       },
     },
     "TSX": {
-      "formatter": {
-        "external": {
-          "command": "node_modules/.bin/prettier",
-          "arguments": ["--stdin-filepath", "{buffer_path}"],
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
+      },
+    },
+  },
+  "lsp": {
+    "eslint": {
+      "settings": {
+        "workingDirectory": {
+          "mode": "auto",
         },
       },
     },
