@@ -56,6 +56,15 @@
         "source.fixAll.eslint": true,
       },
     },
+    "Apex": {
+      "format_on_save": "on",
+      "formatter": "prettier",
+      "prettier": {
+        "allowed": true,
+        "parser": "apex",
+        "plugins": ["prettier-plugin-apex"],
+      },
+    },
   },
   "lsp": {
     "eslint": {

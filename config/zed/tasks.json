@@ -1,3 +1,9 @@
+// Salesforce DX extension (zed-salesforce-extension) only bundles
+// per-language tasks (apex/soql/sosl: test run, anonymous apex, log tail,
+// query/search) that Zed auto-loads while editing those file types.
+// It does not provide org/deploy/retrieve commands, so those are defined
+// here manually and kept generic ($ZED_WORKTREE_ROOT / $ZED_FILE) so they
+// work across any SFDX project.
 [
   {
     "label": "sf: org list",
