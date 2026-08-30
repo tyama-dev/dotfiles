@@ -1,0 +1,47 @@
+[
+  {
+    "label": "sf: org list",
+    "command": "sf",
+    "args": ["org", "list"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": true,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "sf: project retrieve start",
+    "command": "sf",
+    "args": ["project", "retrieve", "start", "--ignore-conflicts"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "sf: project deploy start",
+    "command": "sf",
+    "args": ["project", "deploy", "start", "--ignore-conflicts"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "sf: project retrieve start (current file)",
+    "command": "sf",
+    "args": ["project", "retrieve", "start", "--ignore-conflicts", "--source-dir", "$ZED_FILE"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never"
+  },
+  {
+    "label": "sf: project deploy start (current file)",
+    "command": "sf",
+    "args": ["project", "deploy", "start", "--ignore-conflicts", "--source-dir", "$ZED_FILE"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never"
+  }
+]
