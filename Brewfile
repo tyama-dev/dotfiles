@@ -1,3 +1,6 @@
+tap "hashicorp/tap"
+# Official Amazon AWS command-line interface
+brew "awscli"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
@@ -6,6 +9,8 @@ brew "git"
 brew "go"
 # Manage multiple Node.js versions
 brew "nvm"
+# Terraform
+brew "hashicorp/tap/terraform", trusted: true
 # Terminal-based AI coding assistant
 cask "claude-code"
 # Multiplayer code editor
@@ -17,7 +22,6 @@ vscode "chuckjonas.apex-pmd"
 vscode "dbaeumer.vscode-eslint"
 vscode "esbenp.prettier-vscode"
 vscode "financialforce.lana"
-vscode "github.copilot-chat"
 vscode "golang.go"
 vscode "graphql.vscode-graphql-syntax"
 vscode "ms-azuretools.vscode-containers"
@@ -69,3 +73,5 @@ go "github.com/go-delve/delve/cmd/dlv"
 go "golang.org/x/tools/cmd/godoc"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
+npm "@salesforce/cli"
+npm "corepack"
